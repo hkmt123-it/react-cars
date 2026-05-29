@@ -4,7 +4,7 @@ function App() {
   return (
     <>
       <h1 className="text-size-10 font-bold text-center">CARS</h1>
-      <div className="grid grid-cols-4 gap-7.5 max-w-330 mx-auto mt-10 w-[80%]">
+      <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-7.5 max-w-330 mx-auto mt-10 w-[80%]">
         <Card
           title=" Mercedes S 63 AMG, 4.0 L, 2023 il, 12 850 km"
           img="https://turbo.azstatic.com/uploads/full/2026%2F04%2F13%2F12%2F16%2F24%2F09b5f732-32da-48a2-8e8c-99f91a5455d4%2F43929_oNyNTuCgta448uKjLlxBcA.jpg"
